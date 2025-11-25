@@ -1,0 +1,31 @@
+! p1 - check if the given number is perfect (i.e. it is equal to the sum of its proper divisors)
+
+! EXEC.declfunc(function_name, in, out)
+EXEC.declfunc(function_name:"get-divisor-sum", in:[NUMBERS.integer number], out:[NUMBERS.integer sum_of_divisors]) => {
+    NUMBERS.integer sum = 0;
+
+    NUMBERS.integer start, end;
+    ARITH.assign(start, 2);
+    ARITH.assign(end, ARITH.division(number, 2));
+
+    FLOW.seqloop(start; end; 1) => 
+    {
+        FLOW.if(FLOW.equals(ARITH.modulo(number, start), 0), LOGIC.true) => {
+            ARITH.assign(sum, ARITH.sum(sum, start));
+        }
+    }
+
+    FLOW.return(sum);
+}
+
+EXEC.entrypoint() => {
+    NUMBERS.integer n, res;
+    IO.in(n, NUMBERS.integer, FDS.stdin);
+    ARITH.assign(res, EXEC.get-divisor-sum(n));
+    FLOW.if(COMPARISON.equals(ARITH.subtraction(n, res), 0), LOGIC.true) => {
+        FLOW.return(LOGIC.true);
+    }
+    FLOW.else => {
+        FLOW.return(LOGIC.false);
+    }
+}

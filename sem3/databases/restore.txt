@@ -1,0 +1,101 @@
+CREATE TABLE Style (
+	styleID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50) UNIQUE,
+	noUpgrades INT,
+	specialization VARCHAR(50),
+	costToUpgrade INT
+); --1
+
+CREATE TABLE Location (
+	locationID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50) UNIQUE,
+	estSize VARCHAR(10)
+); --2
+
+CREATE TABLE Organization (
+	orgID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50) UNIQUE,
+	noMembers INT,
+	leader VARCHAR(50),
+	parent VARCHAR(50)
+); --3
+
+
+CREATE TABLE Characters (
+	charID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50),
+	balance INT,
+	style VARCHAR(50),
+	location VARCHAR(50),
+	organization VARCHAR(50),
+
+	FOREIGN KEY (style) REFERENCES Style(name),
+	FOREIGN KEY (location) REFERENCES Location(name),
+	FOREIGN KEY (organization) REFERENCES Organization(name)
+); --4
+
+CREATE TABLE VideoGames (
+	vgID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50),
+	yrOfRelease DATE,
+	price FLOAT
+); --5
+
+CREATE TABLE Venues (
+	venID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50),
+	type VARCHAR(10)
+); --6
+
+CREATE TABLE Minigames (
+	mgID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50),
+); --7
+
+CREATE TABLE Sidestories (
+	sdsID INT PRIMARY KEY IDENTITY(1,1),
+	name VARCHAR(50),
+	description VARCHAR(256),
+	moneyReward INT,
+	xpReward INT
+); --8
+
+CREATE TABLE Venue_Minigame_RelationTable (
+	venID INT NOT NULL,
+	mgID INT NOT NULL,
+	PRIMARY KEY(venID, mgID),
+	FOREIGN KEY (venID) REFERENCES Venues(venID),
+	FOREIGN KEY (mgID) REFERENCES Minigames(mgID)
+); --9
+
+CREATE TABLE Venue_Location_RelationTable (
+	venID INT NOT NULL,
+	locID INT NOT NULL,
+	PRIMARY KEY(venID, locID),
+	FOREIGN KEY (venID) REFERENCES Venues(venID),
+	FOREIGN KEY (locID) REFERENCES Location(locationID)
+); --10
+
+CREATE TABLE VideoGame_Character_RelationTable (
+	vgID INT NOT NULL,
+	charID INT NOT NULL,
+	PRIMARY KEY(vgID, charID),
+	FOREIGN KEY (vgID) REFERENCES VideoGames(vgID),
+	FOREIGN KEY (charID) REFERENCES Characters(charID)
+); --11
+
+CREATE TABLE Character_Sidestory_RelationTable (
+	charID INT NOT NULL,
+	sdsID INT NOT NULL,
+	PRIMARY KEY(charID, sdsID),
+	FOREIGN KEY (sdsID) REFERENCES Sidestories(sdsID),
+	FOREIGN KEY (charID) REFERENCES Characters(charID)
+); --12
+
+ALTER TABLE Venue_Minigame_RelationTable
+ADD CONSTRAINT FK_VeMi_relVe
+FOREIGN KEY (venID) REFERENCES dbo.Venues(venID)
+
+ALTER TABLE Venue_Minigame_RelationTable
+ADD CONSTRAINT FK_VeMi_relMi
+FOREIGN KEY (mgID) REFERENCES dbo.Minigames(mgID)

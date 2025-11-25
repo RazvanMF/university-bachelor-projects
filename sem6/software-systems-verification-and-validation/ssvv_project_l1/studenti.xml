@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Entitati>
+    <student ID="1">
+        <Nume>ION</Nume>
+        <Grupa>333</Grupa>
+    </student>
+    <student ID="3">
+        <Nume>lmao</Nume>
+        <Grupa>931</Grupa>
+    </student>
+    <student ID="4">
+        <Nume>Ion</Nume>
+        <Grupa>227</Grupa>
+    </student>
+    <student ID="id">
+        <Nume>nume</Nume>
+        <Grupa>350</Grupa>
+    </student>
+</Entitati>

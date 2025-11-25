@@ -1,0 +1,14 @@
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\bin\Debug\net8.0\LangaugeAndScanner_Lab04.exe
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\bin\Debug\net8.0\LangaugeAndScanner_Lab04.deps.json
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\bin\Debug\net8.0\LangaugeAndScanner_Lab04.runtimeconfig.json
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\bin\Debug\net8.0\LangaugeAndScanner_Lab04.dll
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\bin\Debug\net8.0\LangaugeAndScanner_Lab04.pdb
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.AssemblyInfoInputs.cache
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.AssemblyInfo.cs
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.csproj.CoreCompileInputs.cache
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.dll
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\refint\LangaugeAndScanner_Lab04.dll
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.pdb
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\LangaugeAndScanner_Lab04.genruntimeconfig.cache
+C:\Users\Razvan\root\projects\SEMESTER 5\LFTC\LangaugeAndScanner_Lab04\obj\Debug\net8.0\ref\LangaugeAndScanner_Lab04.dll

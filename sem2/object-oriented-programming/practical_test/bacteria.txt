@@ -1,0 +1,12 @@
+bacteria 1,bac_spec_a,12,disease q,disease t,disease alpha
+bacteria 2,bac_spec_b,34,disease beta, disease f,disease alpha
+bacteria 3,bac_spec_a,38,disease p,disease x,disease theta
+bacteria 4,bac_spec_b,2,disease ow,disease ta
+bacteria 5,bac_spec_c,7,disease x
+bacteria 6,bac_spec_c,9,disease i,disease o
+bacteria 7,bac_spec_d,11,disease beta,disease theta,disease alpha
+bacteria 8,bac_spec_c,31,disease ukn
+bacteria 9,bac_spec_d,50,disease o,disease t
+bacteria 10,bac_spec_d,17,disease omega,disease phi
+bacteria 11,bac_spec_d,34,disease pho
+bacteria 100,bac_spec_b,5,a

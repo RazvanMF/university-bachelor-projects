@@ -1,0 +1,5 @@
+﻿Σ: abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#_-, ;$+"
+Q: 0,1i,2i,3i,1c,2cns,2cn,2c0,2cstr,3cstr,3c
+q: 0
+F: 3i,3c
+δ: 0:1i:$|1i:2i:abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ|2i:2i:abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-|2i:3i:, ;()ε|0:1c:#|1c:2cns:+-|1c:2c0:0|1c:2cn:123456789|2cn:2cn:0123456789|2cn:3c:, ;()ε|2cns:2cn:123456789|1c:2cstr:"|2cstr:2cstr:abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#_-, ;$+()|2cstr:3cstr:"|2c0:3c:, ;()ε|3cstr:3c:, ;()ε

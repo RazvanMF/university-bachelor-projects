@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net8.0\p2.expl" />
+    <None Include="bin\Debug\net8.0\STconst.out" />
+    <None Include="bin\Debug\net8.0\STvar.out" />
+  </ItemGroup>
+
+</Project>

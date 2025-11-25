@@ -1,0 +1,1324 @@
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		int v
+		v = 10
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		v = 10
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 0
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		v = (v - 1)
+		v = (v - 1)
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(9)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		v = (v - 1)
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 9
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(8)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 8
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+
+		----------[SYMBOL TABLE]----------
+		v -> 8
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(7)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(6)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(5)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(4)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(3)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(2)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(1)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(0)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+		100
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		int v
+		v = 10
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		v = 10
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 0
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		Fork the following: (v = (v - 1); (v = (v - 1); print(v)))
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		v = (v - 1)
+		v = (v - 1)
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(9)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		v = (v - 1)
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 9
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(8)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+		print(v)
+
+		----------[SYMBOL TABLE]----------
+		v -> 8
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 1]//////////
+		----------[EXECUTION STACK]----------
+
+		----------[SYMBOL TABLE]----------
+		v -> 8
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 1]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(7)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(6)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(5)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(4)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(3)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(2)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(1)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		sleep(0)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+
+		----------[SYMBOL TABLE]----------
+		v -> 10
+
+		----------[OUTPUT LOG]----------
+		8
+		100
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		int v
+		v = 20
+		wait(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		v = 20
+		wait(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 0
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(10)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(10); wait(9))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(10)
+		wait(9)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(9)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(9); wait(8))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(9)
+		wait(8)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(8)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(8); wait(7))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(8)
+		wait(7)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(7)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(7); wait(6))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(7)
+		wait(6)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(6)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(6); wait(5))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(6)
+		wait(5)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(5)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(5); wait(4))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(5)
+		wait(4)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(4)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(4); wait(3))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(4)
+		wait(3)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(3)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(3); wait(2))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(3)
+		wait(2)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(2)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(2); wait(1))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(2)
+		wait(1)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(1)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		(print(1); wait(0))
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print(1)
+		wait(0)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		wait(0)
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+		1
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+		print((v * 10))
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+		1
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+
+	//////////[START EXECUTION ON THREAD 0]//////////
+		----------[EXECUTION STACK]----------
+
+		----------[SYMBOL TABLE]----------
+		v -> 20
+
+		----------[OUTPUT LOG]----------
+		10
+		9
+		8
+		7
+		6
+		5
+		4
+		3
+		2
+		1
+		200
+
+		----------[FILE TABLE]----------
+
+		----------[HEAP]----------
+	//////////[END EXECUTION ON THREAD 0]//////////
+

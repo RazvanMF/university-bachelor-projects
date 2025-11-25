@@ -1,0 +1,30 @@
+Given a list L, generate the list of all arrangements of K elements from the list that have product P and sum S.
+
+Ex. L = [1, 2, 3, 10], K = 2, P = 30, S = 13: R = [[3, 10]; [10, 3]]
+
+arrangements([l1,l2,…,ln], K) = {
+
+insert(arrangements([l2,l3,…,ln], K - 1), l1), K > 1,
+arrangements([l2,l3,…,ln], K), if l1 is skipped, K ≥ 1
+[l1], K = 1
+
+insert - tries to put each element on each position in the list
+
+insert([l1,l2,…,ln], elem) = {
+
+[elem] U list, elem on the first position
+l1 U insert([l2,l3,…,ln], elem),  second, third, … position
+
+sum([l1,l2,…,ln]) = {
+
+l1 + sum([l2,…,ln]), n > 0
+0, n = 0
+
+product([l1,l2,…,ln]) = {
+
+l1 * product([l2,…,ln]), n > 0
+1, n = 0
+
+solve([l1,l2,…,ln], K, P, S) = {
+
+A, if A = arrangements([l1,l2,…,ln], K), sum(A) = S, product(A) = P

@@ -1,0 +1,2 @@
+ARITH, IO, COMPARISON, EXEC, FDS, NUMBERS, STRINGS, FLOW, ARRAY, ARITH.sum, ARITH.subtraction, ARITH.division, ARITH.modulo, ARITH.multiplication, IO.in, IO.out, COMPARISON.equals, COMPARISON.greaterthan, COMPARISON.lowerthan, COMPARISON.lower, COMPARISON.greater, COMPARISON.different,
+EXEC.startpoint, EXEC.declfunc, FDS.stdin, FDS.stdout, NUMBERS.integer, NUMBERS.real, STRINGS.character, STRINGS.string, FLOW.seqloop, FLOW.if, FLOW.else, FLOW.elif, FLOW.while, ARRAY.type, ;, !, [, ], $, =, {, }, =>, (, )

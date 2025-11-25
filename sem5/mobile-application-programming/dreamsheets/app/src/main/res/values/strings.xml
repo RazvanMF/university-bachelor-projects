@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">DreamSheets</string>
+    <string name="dummy_album_title">E•MO•TION</string>
+    <string name="dummy_album_artist">Carly Rae Jepsen</string>
+    <string name="dummy_album_yearofrelease">24th June 2015</string>
+    <string name="dummy_album_genre">Electronic, Pop</string>
+    <string name="dummy_album_style">Dance-pop, Synth-pop</string>
+
+    <string name="contentDescriptor_albumCoverImage">jpg/svg of the album cover</string>
+    <string name="contentDescriptor_albumInfoButton">press this to see info for this album</string>
+    <string name="contentDescriptor_albumModifyButton">press this to modify this album</string>
+    <string name="contentDescriptor_albumDeleteButton">press this to delete this album</string>
+    <string name="contentDescriptor_toolbarMenuButton">press this to show a menu</string>
+    <string name="contentDescriptor_toolbarAddButton">press this to add an album</string>
+    <string name="contentDescriptor_toolbarBackButton">press this to go back to the main menu</string>
+    <string name="contentDescriptor_albumCoverPicture">album cover picture, jpg/svg</string>
+
+    <string name="albumTitlePlaceholder">Title:</string>
+    <string name="albumAuthorPlaceholder">Author:</string>
+    <string name="albumReleaseYearPlaceholder">Release Year:</string>
+    <string name="albumGenrePlaceholder">Genres:</string>
+    <string name="albumStylePlaceholder">Styles:</string>
+    <string name="addAlbumCoverLabel">Press on the picture below to add an album cover</string>
+    <string name="addAlbumButtonText">DO IT!</string>
+    <string name="title_activity_add">AddActivity</string>
+    <string name="title_activity_modify">ModifyActivity</string>
+</resources>

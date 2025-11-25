@@ -1,0 +1,26 @@
+! EXPL programming language?
+! file.expl
+! this is a comment - p3 - avg of given numbers
+
+! all programs will begin from EXEC.entrypoint()
+EXEC.entrypoint() => {
+    NUMBERS.integer n, s;
+    NUMBERS.real avg;
+
+    IO.in(n, NUMBERS.integer, FDS.stdin);
+    
+    NUMBERS.integer start, end;
+    ARITH.assign(start, 0);
+    ARITH.assign(end, ARITH.subtraction(end, 1));
+    FLOW.seqloop(start; end; 1) => 
+    {
+        NUMBERS.integer input;
+        IO.in(input, NUMBERS.integer, 0);
+        ARITH.assign(s, ARITH.sum(s, input));
+    }
+
+    ARITH.assign(avg, CAST.integer-to-real(s));
+    ARITH.assign(avg, ARITH.division(avg, n));
+    IO.out(avg, FDS.stdout);
+}
+

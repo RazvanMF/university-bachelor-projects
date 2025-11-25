@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "scanner": {
+      "commandName": "Project",
+      "commandLineArgs": "tokens.in\r\np2.expl"
+    }
+  }
+}

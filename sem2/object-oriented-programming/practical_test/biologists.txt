@@ -1,0 +1,4 @@
+biologist a,bac_spec_a,bac_spec_b
+biologist b,bac_spec_a,bac_spec_c
+biologist c,bac_spec_b,bac_spec_c
+biologist d,bac_spec_d

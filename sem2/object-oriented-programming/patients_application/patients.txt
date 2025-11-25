@@ -1,0 +1,11 @@
+patient a,undiagnosed,,,28/05/2020
+patient b,vaccine for cat,veterinarian,doctor c,13/04/2021
+patient c,undiagnosed,,,12/01/2001
+patient d,heart surgery,surgeon,doctor b,02/01/2007
+patient e,brain surgery,surgeon,doctor d,26/12/2022
+patient f,tummy ache,GP,doctor a,20/10/2015
+patient g,high fever,GP,doctor a,09/06/2019
+patient h,undiagnosed,,,11/09/2001
+patient i,dog problems,veterinarian,doctor c,10/08/2015
+patient z,undiagnosed,,,28/06/2023
+patient alpha,ouchie to head,surgeon,doctor b,28/06/2023

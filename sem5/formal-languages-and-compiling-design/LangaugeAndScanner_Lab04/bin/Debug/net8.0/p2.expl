@@ -1,0 +1,24 @@
+!p2 - given 2 numbers, check if they're prime
+
+EXEC.entrypoint() => {
+    NUMBERS.integer $a, $b;
+    IO.in($a, NUMBERS.integer, FDS.stdin);
+    IO.in($b, NUMBERS.integer, FDS.stdin);
+
+    FLOW.while(LOGIC.not(COMPARISON.equals($a, $b))) =>
+    {
+        FLOW.if(COMPARISON.equals(COMPARISON.greater($a, $b), LOGIC.true)) => {
+            ARITH.assign($a, ARITH.subtraction($a, $b));
+        }
+        FLOW.else => {
+            ARITH.assign($b, ARITH.subtraction($b, $a));
+        }
+    }
+
+    FLOW.if(COMPARISON.equals($a, #1), LOGIC.true) => {
+        IO.out(#"true", FDS.stdout);
+    }
+    FLOW.else => {
+        IO.out(#"false", FDS.stdout);
+    }
+}

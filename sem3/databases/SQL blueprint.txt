@@ -1,0 +1,79 @@
+CREATE TABLE Style (
+	styleID INT PRIMARY KEY,
+	name VARCHAR(50),
+	noUpgrades INT,
+	specialization VARCHAR(50)
+); --1
+
+CREATE TABLE Location (
+	locationID INT PRIMARY KEY,
+	name VARCHAR(50),
+	estSize VARCHAR(10)
+); --2
+
+CREATE TABLE Organization (
+	orgID INT PRIMARY KEY,
+	name VARCHAR(50),
+	noMembers INT,
+	leader VARCHAR(50)
+); --3
+
+
+CREATE TABLE Characters (
+	charID INT PRIMARY KEY,
+	name VARCHAR(50),
+	balance INT,
+	style VARCHAR(50) FOREIGN KEY REFERENCES Style(name),
+	location VARCHAR(50) FOREIGN KEY REFERENCES Location(name),
+	organization VARCHAR(50) FOREIGN KEY REFERENCES Organization(name)
+); --4
+
+CREATE TABLE VideoGames (
+	vgID INT PRIMARY KEY,
+	name VARCHAR(50),
+	yrOfRelease DATE,
+	price FLOAT
+); --5
+
+CREATE TABLE Venues (
+	venID INT PRIMARY KEY,
+	name VARCHAR(50),
+	type VARCHAR(10)
+); --6
+
+CREATE TABLE Minigames (
+	mgID INT PRIMARY KEY,
+	name VARCHAR(50)
+); --7
+
+CREATE TABLE Sidestories (
+	sdsID INT PRIMARY KEY,
+	name VARCHAR(50),
+	description VARCHAR(256),
+	moneyReward INT,
+	xpReward INT
+); --8
+
+CREATE TABLE Venue_Minigame_RelationTable (
+	venID INT NOT NULL FOREIGN KEY REFERENCES Venue(venID),
+	mgID INT NOT NULL FOREIGN KEY REFERENCES Minigames(mgID),
+	PRIMARY KEY(venID, mgID)
+); --9
+
+CREATE TABLE Venue_Location_RelationTable (
+	venID INT NOT NULL FOREIGN KEY REFERENCES Venue(venID),
+	locID INT NOT NULL FOREIGN KEY REFERENCES Locations(locID),
+	PRIMARY KEY(venID, locID)
+); --10
+
+CREATE TABLE VideoGame_Character_RelationTable (
+	vgID INT NOT NULL FOREIGN KEY REFERENCES VideoGames(vgID),
+	charID INT NOT NULL FOREIGN KEY REFERENCES Characters(charID)
+	PRIMARY KEY(vgID, charID)
+); --11
+
+CREATE TABLE Character_Sidestory_RelationTable (
+	charID INT NOT NULL FOREIGN KEY REFERENCES Sidestories(vgID),
+	sdsID INT NOT NULL FOREIGN KEY REFERENCES Characters(charID)
+	PRIMARY KEY(charID, sdsID)
+); --12

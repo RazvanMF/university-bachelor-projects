@@ -1,0 +1,36 @@
+SELECT C2, SUM(C3) AS TotalC3, AVG(C3) AS AvgC3
+FROM Songs
+WHERE C3 > 100 OR C4 > 100
+GROUP BY C2
+HAVING SUM(C3) > 50
+
+SELECT * 
+FROM (
+	SELECT FK1, FK2, C3
+	FROM Songs
+	WHERE FK1 = FK2) r1
+INNER JOIN
+(SELECT FK1, FK2, C4, C5
+FROM Songs
+WHERE C4 < 40 and C5 LIKE '%A') r2
+ON r1.FK1 = r2.FK1 AND r1.FK2 = r2.FK2
+
+
+GO
+CREATE OR ALTER TRIGGER TrOnUpdate
+ ON dbo.Songs
+ FOR Update
+AS
+	DECLARE @total INT = 0
+	SELECT @total = SUM(i.C4 - d.C4)
+	FROM deleted d INNER JOIN inserted i ON d.FK1 = i.FK1 AND d.FK2 = i.FK2
+	WHERE d.C4 < i.C4
+	PRINT @total
+GO
+
+
+
+UPDATE Songs
+SET C4 = 10
+WHERE FK1 > FK2
+

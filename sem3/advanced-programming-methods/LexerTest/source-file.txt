@@ -1,0 +1,5 @@
+[startup][
+    int n;
+    n = 20;
+    print(n);
+]

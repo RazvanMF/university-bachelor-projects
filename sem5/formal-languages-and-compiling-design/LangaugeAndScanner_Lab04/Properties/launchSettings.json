@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "LangaugeAndScanner_Lab04": {
+      "commandName": "Project",
+      "commandLineArgs": "tokens.in\r\np2.expl"
+    }
+  }
+}

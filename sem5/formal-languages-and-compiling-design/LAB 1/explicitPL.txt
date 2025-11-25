@@ -1,0 +1,114 @@
+! p1 - check if the given number is perfect (i.e. it is equal to the sum of its proper divisors)
+
+! EXEC.declfunc(function_name, in, out)
+EXEC.declfunc(function_name:"get-divisor-sum", in:[NUMBERS.integer number], out:[NUMBERS.integer sum_of_divisors]) => {
+    NUMBERS.integer sum = 0;
+
+    NUMBERS.integer start, end;
+    ARITH.assign(start, 2);
+    ARITH.assign(end, ARITH.division(number, 2));
+
+    FLOW.seqloop(start; end; 1) => 
+    {
+        FLOW.if(FLOW.equals(ARITH.modulo(number, start), 0), LOGIC.true) => {
+            ARITH.assign(sum, ARITH.sum(sum, start));
+        }
+    }
+
+    FLOW.return(sum);
+}
+
+EXEC.entrypoint() => {
+    NUMBERS.integer n, res;
+    IO.in(n, NUMBERS.integer, FDS.stdin);
+    ARITH.assign(res, EXEC.get-divisor-sum(n));
+    FLOW.if(COMPARISON.equals(ARITH.subtraction(n, res), 0), LOGIC.true) => {
+        FLOW.return(LOGIC.true);
+    }
+    FLOW.else => {
+        FLOW.return(LOGIC.false);
+    }
+}
+
+=========================================================================
+! p1 - check if the given number is perfect (i.e. it is equal to the sum of its proper divisors)
+
+! EXEC.declfunc(function_name, in, out)
+EXEC.declfunc(function_name:"get-divisor-sum", in:NUMBERS.integer number, out:[NUMBERS.integer sum_of_divisors]) => {  ! error
+    NUMBERS.integer sum = 0;
+
+    NUMBERS.integer start, end  ! error no semicolom
+    ARITH.assign(end, ARITH.division(number, 2));
+
+    FLOW.seqloop(start = 2; end; 1) =>  ! error
+    {
+        FLOW.if(FLOW.equals(ARITH.modulo(number, start), 0), LOGIC.true) => {
+            ARITH.assign(sum, ARITH.sum(sum, start));
+        }
+    }
+
+    FLOW.return(sum);
+}
+
+EXEC.entrypoint() => {
+    NUMBERS.integer n, res;
+    IO.in(n, NUMBERS.integer, FDS.stdin);
+    ARITH.assign(res, get-divisor-sum(n));  ! error - should've been called EXEC.get-divisor-sum(n)
+    FLOW.if(FLOW.equals(ARITH.subtraction(n, res), 0), LOGIC.true) => {
+        FLOW.return(LOGIC.true);
+    }
+    FLOW.else => {
+        FLOW.return(LOGIC.false);
+    }
+}
+=========================================================================
+! p2 - given 2 numbers, check if they're prime
+
+EXEC.entrypoint() => {
+    NUMBERS.integer a, b;
+    IO.in(a, NUMBERS.integer, FDS.stdin);
+    IO.in(b, NUMBERS.integer, FDS.stdin);
+
+    FLOW.while(LOGIC.not(FLOW.equals(a, b))) =>
+    {
+        FLOW.if(FLOW.equals(COMPARISON.greater-than(a, b), LOGIC.true)) => {
+            ARITH.assign(a, ARITH.subtraction(a, b));
+        }
+        FLOW.else => {
+            ARITH.assign(b, ARITH.subtraction(b, a));
+        }
+    }
+
+    FLOW.if(FLOW.equals(a, 1), LOGIC.true) => {
+        IO.out("true", FDS.stdout);
+    }
+    FLOW.else => {
+        IO.out("false", FDS.stdout);
+    }
+}
+=========================================================================
+! p3 - avg of given numbers
+
+! all programs will begin from EXEC.entrypoint()
+EXEC.entrypoint() => {
+    NUMBERS.integer n, s;
+    NUMBERS.real avg;
+
+    IO.in(n, NUMBERS.integer, FDS.stdin);
+    
+    NUMBERS.integer start, end;
+    ARITH.assign(start, 0);
+    ARITH.assign(end, ARITH.subtraction(end, 1));
+    FLOW.seqloop(start; end; 1) => 
+    {
+        NUMBERS.integer input;
+        IO.in(input, NUMBERS.integer, 0);
+        ARITH.assign(s, ARITH.sum(s, input));
+    }
+
+    ARITH.assign(avg, CAST.integer-to-real(s));
+    ARITH.assign(avg, ARITH.division(avg, n));
+    IO.out(avg, FDS.stdout);
+}
+
+=========================================================================

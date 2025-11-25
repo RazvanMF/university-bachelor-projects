@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Entitati>
+    <nota IDStudent="1" IDTema="1">
+        <Nota>10.0</Nota>
+        <SaptamanaPredare>7</SaptamanaPredare>
+        <Feedback>done</Feedback>
+    </nota>
+    <nota IDStudent="1" IDTema="2">
+        <Nota>7.5</Nota>
+        <SaptamanaPredare>9</SaptamanaPredare>
+        <Feedback>done</Feedback>
+    </nota>
+    <nota IDStudent="1" IDTema="3">
+        <Nota>7.5</Nota>
+        <SaptamanaPredare>10</SaptamanaPredare>
+        <Feedback>lalaland</Feedback>
+    </nota>
+    <nota IDStudent="1" IDTema="4">
+        <Nota>5.0</Nota>
+        <SaptamanaPredare>14</SaptamanaPredare>
+        <Feedback>5</Feedback>
+    </nota>
+</Entitati>

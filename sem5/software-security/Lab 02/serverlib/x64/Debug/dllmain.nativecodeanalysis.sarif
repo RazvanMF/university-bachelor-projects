@@ -1,0 +1,43 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.41.34120.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/razvan/projects/semester 5/softsec/lab 02/serverlib/dllmain.c"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "52251f63aa3697811cecdd7a7b56ebb94c80860cdb92a28c901658baa1b3e3a3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/razvan/projects/semester 5/softsec/lab 02/utils/utils.h"
+          },
+          "hashes": {
+            "sha-256": "dba1b203325666e9ff4161bb43cda4fd61597d313bd5f44bf9ee05fcca2f24b2"
+          }
+        }
+      ]
+    }
+  ]
+}
